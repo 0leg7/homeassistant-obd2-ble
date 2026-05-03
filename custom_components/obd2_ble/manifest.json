@@ -1,0 +1,23 @@
+{
+  "domain": "obd2_ble",
+  "name": "OBD-II Bluetooth LE",
+  "version": "0.1.0",
+  "documentation": "https://github.com/0leg7/homeassistant-obd2-ble",
+  "issue_tracker": "https://github.com/0leg7/homeassistant-obd2-ble/issues",
+  "codeowners": ["@0leg7"],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "iot_class": "local_polling",
+  "requirements": [],
+  "bluetooth": [
+    { "local_name": "IOS-Vlink" },
+    { "local_name": "Vgate*" },
+    { "local_name": "iCar*" },
+    { "local_name": "OBDII*" },
+    { "local_name": "OBD2*" },
+    { "local_name": "OBD-II*" },
+    { "local_name": "ELM327*" },
+    { "local_name": "Veepeak*" },
+    { "local_name": "vLinker*" }
+  ]
+}

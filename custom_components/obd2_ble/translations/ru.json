@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OBD-II Bluetooth LE",
+        "description": "Настройка BLE OBD-II адаптера на базе ELM327. Адаптер должен быть воткнут в OBD-разъём авто. ECU отвечает только при включённом зажигании; без зажигания читается только напряжение питания.",
+        "data": {
+          "address": "Bluetooth-адрес",
+          "name": "Имя адаптера",
+          "interval": "Интервал опроса (сек)",
+          "pids": "Параметры для чтения"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Этот адаптер уже добавлен",
+      "not_supported": "Устройство не похоже на ELM327 OBD-адаптер"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Настройки OBD-II BLE",
+        "data": {
+          "interval": "Интервал опроса (сек)",
+          "pids": "Параметры для чтения"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "engine_load":      { "name": "Нагрузка двигателя" },
+      "coolant_temp":     { "name": "Температура охлаждающей жидкости" },
+      "stft_b1":          { "name": "Короткая коррекция топлива B1" },
+      "ltft_b1":          { "name": "Долгая коррекция топлива B1" },
+      "intake_map":       { "name": "Давление во впуске" },
+      "rpm":              { "name": "Обороты двигателя" },
+      "speed":            { "name": "Скорость" },
+      "intake_air_temp":  { "name": "Температура впускного воздуха" },
+      "throttle":         { "name": "Положение дроссельной заслонки" },
+      "run_time":         { "name": "Время работы с пуска" },
+      "distance_mil_on":  { "name": "Пробег с горящим Check Engine" },
+      "fuel_level":       { "name": "Уровень топлива" },
+      "distance_clear":   { "name": "Пробег с момента сброса ошибок" },
+      "control_voltage":  { "name": "Напряжение бортсети (от ECU)" },
+      "ambient_temp":     { "name": "Температура за бортом" },
+      "time_mil_on":      { "name": "Время с горящим Check Engine" },
+      "oil_temp":         { "name": "Температура моторного масла" },
+      "dtc_active":       { "name": "Активные ошибки (DTC)" },
+      "dtc_pending":      { "name": "Ожидающие ошибки (DTC)" }
+    }
+  }
+}

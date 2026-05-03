@@ -1,0 +1,25 @@
+read_now:
+  name: "Read OBD now"
+  description: >-
+    Forces immediate OBD session: connect to the adapter, read all configured
+    PIDs and DTC, disconnect.
+  fields:
+    entry_id:
+      name: Entry
+      description: "Optional config entry ID (omit to refresh all configured adapters)."
+      example: "01ABC..."
+      selector:
+        text:
+
+clear_dtc:
+  name: "Clear DTC"
+  description: >-
+    Sends Mode 04 (Clear DTC). WARNING — this also resets readiness monitors;
+    next emissions inspection may require driving the car through several cycles.
+  fields:
+    entry_id:
+      name: Entry
+      description: "Optional config entry ID (omit to clear DTC on all configured adapters)."
+      example: "01ABC..."
+      selector:
+        text:

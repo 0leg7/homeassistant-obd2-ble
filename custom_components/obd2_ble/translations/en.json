@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OBD-II Bluetooth LE",
+        "description": "Configure your ELM327-based BLE OBD-II adapter. Adapter must be plugged into the OBD-II port. Polling reads voltage and selected parameters; ECU only responds when ignition is ON.",
+        "data": {
+          "address": "Bluetooth address",
+          "name": "Adapter name",
+          "interval": "Polling interval (seconds)",
+          "pids": "Parameters to read"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This adapter is already configured",
+      "not_supported": "Device does not look like an ELM327 OBD adapter"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OBD-II BLE settings",
+        "data": {
+          "interval": "Polling interval (seconds)",
+          "pids": "Parameters to read"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "engine_load":      { "name": "Engine load" },
+      "coolant_temp":     { "name": "Coolant temperature" },
+      "stft_b1":          { "name": "Short-term fuel trim B1" },
+      "ltft_b1":          { "name": "Long-term fuel trim B1" },
+      "intake_map":       { "name": "Intake manifold pressure" },
+      "rpm":              { "name": "Engine RPM" },
+      "speed":            { "name": "Vehicle speed" },
+      "intake_air_temp":  { "name": "Intake air temperature" },
+      "throttle":         { "name": "Throttle position" },
+      "run_time":         { "name": "Run time since start" },
+      "distance_mil_on":  { "name": "Distance with check engine on" },
+      "fuel_level":       { "name": "Fuel level" },
+      "distance_clear":   { "name": "Distance since codes cleared" },
+      "control_voltage":  { "name": "Control module voltage" },
+      "ambient_temp":     { "name": "Ambient air temperature" },
+      "time_mil_on":      { "name": "Time with check engine on" },
+      "oil_temp":         { "name": "Engine oil temperature" },
+      "dtc_active":       { "name": "Active DTC count" },
+      "dtc_pending":      { "name": "Pending DTC count" }
+    }
+  }
+}
